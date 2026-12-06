@@ -19,7 +19,7 @@ This project analyzes a fictional retail dataset to understand revenue, profit, 
 - Office Supplies had the highest number of returned orders.
 
 ## Tableau Dashboard
-https://public.tableau.com/app/profile/bibi.ali/viz/CIS200-BibiAli-RetailRevenueProfitPerformance/Dashboard1
+https://public.tableau.com/authoring/CIS200-BibiAli-RetailRevenueProfitPerformance/RevenuebyRegion/Retail Revenue %26 Profit Performance.#2
 ## Dashboard Screenshot
 
 ![Retail Sales Dashboard](Screenshot%202026-12-05%20174248.png)
