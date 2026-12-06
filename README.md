@@ -20,6 +20,6 @@ This project analyzes a fictional retail dataset to understand revenue, profit, 
 
 ## Tableau Dashboard
 https://public.tableau.com/authoring/CIS200-BibiAli-RetailRevenueProfitPerformance/RevenuebyRegion/Retail Revenue %26 Profit Performance.#2
-## [Retail Sales Dashboard
+## Retail Sales Dashboard
 
 ![Retail Sales Dashboard](Screenshot%202026-12-05%20174248.png)
